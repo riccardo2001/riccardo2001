@@ -83,25 +83,6 @@ const riccardo = {
 
 <div align="center">
 
-## 📊 GitHub Stats
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=riccardo2001&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=a78bfa&line=7c3aed&point=ec4899)
-
-<br/>
-
-<img height="180em" src="https://github-readme-stats-eight-blue-57.vercel.app/api?username=riccardo2001&show_icons=true&theme=tokyonight&count_private=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=ec4899&v=1" />
-<img height="180em" src="https://github-readme-stats-eight-blue-57.vercel.app/api/top-langs/?username=riccardo2001&layout=compact&theme=tokyonight&langs_count=8&count_private=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&v=1" />
-
-<br/>
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=riccardo2001&theme=tokyonight&hide_border=true&background=0d1117&ring=7c3aed&fire=ec4899&currStreakLabel=a78bfa)](https://git.io/streak-stats)
-
-</div>
-
----
-
-<div align="center">
-
 ## 💡 Dev Philosophy
 
 </div>
